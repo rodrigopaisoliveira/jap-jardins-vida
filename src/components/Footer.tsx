@@ -36,7 +36,7 @@ const Footer = () => {
               >
                 <img
                   src={logo}
-                  alt="JAP Serviços Manutencão Piscinas e Jardins"
+                  alt="JAP Serviços Manutenção Piscinas e Jardins"
                   className="h-14 w-auto object-contain cursor-pointer"
                 />
               </button>
@@ -83,6 +83,22 @@ const Footer = () => {
                   Sobre Nós
                 </button>
               </li>
+              <li>
+                <button 
+                  onClick={() => handleNavigation("/contactos")} 
+                  className="text-muted-foreground hover:text-primary transition-colors text-left"
+                >
+                  Contactos
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => handleNavigation("/curriculos")} 
+                  className="text-muted-foreground hover:text-primary transition-colors text-left"
+                >
+                  Recrutamento
+                </button>
+              </li>
             </ul>
           </div>
 
@@ -110,7 +126,7 @@ const Footer = () => {
               <li className="flex items-start gap-2">
                 <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <a
-                  href="https://maps.google.com"
+                  href="https://www.google.com/maps/search/?api=1&query=Centro+Comercial+Santiago+R.+L%C3%BAcio+Borges+da+Costa+2950-255+Palmela"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors"
@@ -133,7 +149,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center text-muted-foreground text-sm">
-          <p>© {new Date().getFullYear()} JAP Serviços Manutencão Piscinas e Jardins. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} JAP Serviços Manutenção Piscinas e Jardins. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

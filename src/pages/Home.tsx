@@ -32,7 +32,7 @@ const Home = () => {
         <div className="relative z-10 container mx-auto px-4 text-white">
           <div className="max-w-2xl animate-slide-up">
             <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-              JAP Serviços Manutencão <br />
+              JAP Serviços Manutenção <br />
               <span className="text-accent">Piscinas e Jardins</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
