@@ -150,6 +150,9 @@ const Footer = () => {
 
         <div className="border-t border-border mt-8 pt-8 text-center text-muted-foreground text-sm">
           <p>© {new Date().getFullYear()} JAP Serviços Manutenção Piscinas e Jardins. Todos os direitos reservados.</p>
+          <Link to="/privacidade" className="inline-block mt-2 hover:text-primary transition-colors">
+            Política de Privacidade
+          </Link>
         </div>
       </div>
     </footer>

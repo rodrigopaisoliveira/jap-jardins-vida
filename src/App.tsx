@@ -16,6 +16,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Curriculos from "@/pages/Curriculos";
+import Privacidade from "./pages/Privacidade";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -50,6 +51,7 @@ const App = () => (
               <Route path="/sobre" element={<About />} />
               <Route path="/contactos" element={<Contact />} />
               <Route path="/curriculos" element={<Curriculos />} />
+              <Route path="/privacidade" element={<Privacidade />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>

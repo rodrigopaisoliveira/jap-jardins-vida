@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { FileText, Mail, Phone, ShieldCheck, Send, Briefcase, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -292,7 +293,8 @@ ${formData.name}`
                   />
                   <label htmlFor="consent" className="text-sm text-muted-foreground">
                     Autorizo o tratamento dos meus dados pessoais para efeitos de recrutamento,
-                    nos termos da Política de Privacidade.
+                    nos termos da{" "}
+                    <Link to="/privacidade" target="_blank" className="underline hover:text-primary">Política de Privacidade</Link>.
                   </label>
                 </div>
 
