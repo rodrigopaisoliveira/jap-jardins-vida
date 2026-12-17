@@ -76,9 +76,9 @@ const Curriculos = () => {
     }
 
     const destinatario = "jap.jardinscomvida@hotmail.com"; // <-- substitui se necessário
-    const assunto = encodeURIComponent("Candidatura - JAP Serviços Manutencão Piscinas e Jardins");
+    const assunto = encodeURIComponent("Candidatura - JAP Serviços Manutenção Piscinas e Jardins");
     const corpo = encodeURIComponent(
-      `Olá JAP Serviços Manutencão Piscinas e Jardins,
+      `Olá JAP Serviços Manutenção Piscinas e Jardins,
 
 O meu nome é ${formData.name}.
 Email: ${formData.email}
@@ -122,7 +122,7 @@ ${formData.name}`
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-5xl font-bold mb-6 animate-fade-in">Venha trabalhar connosco!</h1>
           <p className="text-xl max-w-3xl mx-auto opacity-90 animate-slide-up">
-            Junte-se à equipa da JAP Serviços Manutencão Piscinas e Jardins. Envie o seu currículo e conte-nos porque gostaria de trabalhar connosco.
+            Junte-se à equipa da JAP Serviços Manutenção Piscinas e Jardins. Envie o seu currículo e conte-nos porque gostaria de trabalhar connosco.
           </p>
         </div>
       </section>
@@ -178,7 +178,7 @@ ${formData.name}`
             <div>
               <h2 className="text-3xl font-bold mb-6">Submeter Candidatura</h2>
               <p className="text-muted-foreground mb-8">
-                Preencha o formulário — será aberto um e-mail já preparado para a JAP Serviços Manutencão Piscinas e Jardins.
+                Preencha o formulário — será aberto um e-mail já preparado para a JAP Serviços Manutenção Piscinas e Jardins.
                 <br />
                 <span className="font-medium">Lembre-se de anexar o seu CV</span> (e carta de apresentação, se aplicável) antes de enviar.
               </p>
@@ -194,7 +194,7 @@ ${formData.name}`
                     <p className="text-sm text-muted-foreground">
                       Por proteção de dados, o envio é feito diretamente por e-mail.
                       Quando submeter o formulário, será automaticamente aberto um e-mail preparado
-                      para a JAP Serviços Manutencão Piscinas e Jardins — basta anexar o seu <strong>CV</strong> e, se desejar, a sua
+                      para a JAP Serviços Manutenção Piscinas e Jardins — basta anexar o seu <strong>CV</strong> e, se desejar, a sua
                       <strong> carta de apresentação</strong>.                    </p>
                   </div>
                 </CardContent>

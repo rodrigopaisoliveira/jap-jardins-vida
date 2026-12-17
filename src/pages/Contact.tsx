@@ -20,9 +20,9 @@ const handleSubmit = (e: React.FormEvent) => {
 
   // Endereço da empresa
   const destinatario = "jap.jardinscomvida@hotmail.com"; // <-- coloca o email real da empresa
-  const assunto = encodeURIComponent("Pedido de Orçamento - JAP Serviços Manutencão Piscinas e Jardins");
+  const assunto = encodeURIComponent("Pedido de Orçamento - JAP Serviços Manutenção Piscinas e Jardins");
   const corpo = encodeURIComponent(
-    `Olá JAP Serviços Manutencão Piscinas e Jardins,
+    `Olá JAP Serviços Manutenção Piscinas e Jardins,
 
 O meu nome é ${formData.name}.
 Email: ${formData.email}
@@ -125,7 +125,7 @@ const contactInfo = [
               // Usamos 'group' para poder estilizar o conteúdo interno no hover
               <a 
                 key={index} 
-                href={info.link || "#"}
+                href={info.link || undefined}
                 target={info.title === "Morada" ? "_blank" : undefined}
                 rel={info.title === "Morada" ? "noopener noreferrer" : undefined} 
                 // Classes de estilo neutro para evitar a alteração de cor/sublinhado do link, exceto no hover do cartão
@@ -237,7 +237,7 @@ const contactInfo = [
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Localização JAP Serviços Manutencão Piscinas e Jardins"
+                    title="Localização JAP Serviços Manutenção Piscinas e Jardins"
                   />
                 </div>
               </div>

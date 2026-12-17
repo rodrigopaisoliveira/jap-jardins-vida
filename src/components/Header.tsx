@@ -56,7 +56,7 @@ const Header = () => {
         >
           <img
             src={logo}
-            alt="JAP Serviços Manutencão Piscinas e Jardins"
+            alt="JAP Serviços Manutenção Piscinas e Jardins"
             className="h-14 w-auto object-contain cursor-pointer"
           />
         </Link>
